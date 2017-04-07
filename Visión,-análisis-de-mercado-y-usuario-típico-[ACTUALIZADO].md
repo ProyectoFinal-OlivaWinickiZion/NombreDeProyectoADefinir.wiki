@@ -17,8 +17,8 @@ También existen los videotutoriales, cursos en la vida real y buscar en interne
 
 Nuestra idea sería mantener el como funciona de los cursos prácticos y de los pasos a pasos pero no utilizar los videos ya que no son prácticos para el usuario y este tiene que salir del video y probarlo y así la cantidad de veces necesarias, No es efectivo!!!.
 También nuestra idea sería que el usuario aprenda, no que la aplicación lo haga por él y que cuando deje de usarla no sepa como hacerlo, sino todo lo contrario.
- 
-**Usuario típico: **
+** **
+****Usuario típico: ****
 
 El usuario típico de nuestra app, se llama Zara, es una jubilada, ex docente de música, que compro un Samsung ultimo modelo, y tiene una remota idea de cómo se usa ya que sus nietos o sus hijos le dieron breves explicaciones sobre el uso de WhatsApp y Facebook. Lo que le pasa a Zara es que no se acuerda cosas de las explicaciones que le dieron o le da vergüenza volver a preguntar porque siente que los otros no le tienen paciencia, y en efecto lo que busca es tener la misma facilidad que cualquiera para utilizar su nuevo celular
 Por otra parte también se encuentra Malena, de 14 años, muy apegada con las últimas noticias respecto a las tecnologías y sus pequeños detalles,  que quiere aprender lo último en curiosidades sobre aplicaciones, y que leyó en alguna reseña en la web, que en efecto, nuestra aplicación puede darle a conocer estas curiosidades, para optimizar su uso sobre las principales aplicaciones de su smartphone
