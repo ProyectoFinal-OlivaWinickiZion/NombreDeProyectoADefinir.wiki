@@ -5,8 +5,8 @@
 -Clase de botones físicos/digitales del teléfono. 
 -Para qué sirven y dónde están ubicados. Se deberá decir si están en el costado izquierdo o derecho. Ejemplo, Motorola tiene los botones de volumen y desbloqueo en el costado derecho, mientras que Samsung los tiene en el costado izquierdo a los de volumen y al de desbloqueo en el derecho.
 
--Clase de simbología. 
-* Lista de símbolos a enseñar:
+**Clase de simbología:** 
+-Lista de símbolos a enseñar:
 * Flecha hacia atrás (para volver)
 * Home (para ir al home)
 * Papelera (de eliminados)
