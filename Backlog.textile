@@ -4,25 +4,26 @@
 -Ajustar el tamaño de la letra para que sea legible.
 -Clase de botones físicos/digitales del teléfono. 
 -Para qué sirven y dónde están ubicados. Se deberá decir si están en el costado izquierdo o derecho. Ejemplo, Motorola tiene los botones de volumen y desbloqueo en el costado derecho, mientras que Samsung los tiene en el costado izquierdo a los de volumen y al de desbloqueo en el derecho.
+
 -Clase de simbología. 
--Lista de símbolos a enseñar:
--Flecha hacia atrás (para volver)
--Home (para ir al home)
--Papelera (de eliminados)
--Lápiz (para editar)
--Lupa (para buscar)
--Cruz (para eliminar)
--El “+” (de creación de contenido)
--Engranaje/Llave francesa (de configuración)
--Corazón (de “me gusta”)
--Estrella (de “favorito/s”)
--Speaker (de volumen)
--Los 3 puntos (de opciones)
--Clip (de adjuntar archivo)
--Globo de diálogo (de comentarios)
--Teléfono (de telefonía)
--Micrófono (para grabar audio)
--La “i” (de información/más información)
+* Lista de símbolos a enseñar:
+* Flecha hacia atrás (para volver)
+* Home (para ir al home)
+* Papelera (de eliminados)
+* Lápiz (para editar)
+* Lupa (para buscar)
+* Cruz (para eliminar)
+* El “+” (de creación de contenido)
+* Engranaje/Llave francesa (de configuración)
+* Corazón (de “me gusta”)
+* Estrella (de “favorito/s”)
+* Speaker (de volumen)
+* Los 3 puntos (de opciones)
+* Clip (de adjuntar archivo)
+* Globo de diálogo (de comentarios)
+* Teléfono (de telefonía)
+* Micrófono (para grabar audio)
+* La “i” (de información/más información)
 
 **-Las lecciones**: la metodología que se utilizará para enseñar al usuario consistirá un sistema de paso a paso en activities superpuestas a la aplicación de la que se tiene que enseñar. Como no se puede usar en simultáneo nuestra aplicación junto con la que se tiene que enseñar, utilizaremos un sistema con una notificación siempre activa, que cambiará acorde a lo que esté sucediendo en nuestra app de forma nativa. A modo explicativo, esto es lo que sucedería si el usuario quisiera iniciar la lección de cómo tomar una foto:
 -Dentro de nuestra app, una vez apretado el botón de “aprender”, llevará directamente a la aplicación de cámara.
@@ -56,3 +57,7 @@
 
 
 
+
+***
+
+***
